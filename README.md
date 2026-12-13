@@ -1,0 +1,39 @@
+# Machine Learning from Scratch
+
+I put this curriculum together because I want to understand machine learning well enough to design, train, and evaluate my own models. In particular, I want to understand the mathematics behind the operations I’ll eventually delegate to a framework like PyTorch.
+
+I’ll begin with linear regression and implement gradient descent and backpropagation in Python using NumPy. Later labs will cover computer vision, language modeling, and retrieval. For the final project, I plan to build a search engine for an archive of text and images.
+
+All 15 labs are planned. Work begins with linear regression.
+
+## How I’ll test my work
+
+In Labs 2 and 3, I’ll give two neural networks identical parameters and the same batch of labeled examples. Before the first update, I’ll compare predictions, loss, and per-parameter gradients from my NumPy implementation with PyTorch’s automatic differentiation. If predictions and loss agree but gradients diverge, I’ll know to investigate the backward pass.
+
+## Planned labs
+
+| Lab | Focus | Planned work |
+| ---: | --- | --- |
+| 01 | Linear regression | Vary the learning rate and compare linear fits on linear and nonlinear data. |
+| 02 | Neural networks | Implement forward propagation and backpropagation in NumPy. |
+| 03 | PyTorch and GPU acceleration | Check manual gradients against PyTorch autograd and benchmark CPU and GPU throughput across batch sizes. |
+| 04 | Computer vision | Train a convolutional classifier and measure the effect of data augmentation on validation accuracy. |
+| 05 | Tokenization | Compare character and byte-pair tokenizers by vocabulary size, sequence length, and exact text reconstruction. |
+| 06 | Embeddings | Train word embeddings and inspect nearest neighbors using cosine similarity. |
+| 07 | Language modeling | Train a next-token predictor and compare samples at different temperatures. |
+| 08 | Transformers | Implement causal self-attention and test that future tokens cannot influence earlier predictions. |
+| 09 | Training infrastructure | Resume training from a checkpoint and compare the next update with an uninterrupted run. |
+| 10 | Small-scale pretraining | Pretrain a small language model and investigate memorization and generalization. |
+| 11 | Fine-tuning | Measure the effect of low-rank adaptation on task performance and memory use. |
+| 12 | Training vs. retrieval | Compare fine-tuning and retrieval on the same set of questions. |
+| 13 | Preference optimization | Evaluate preference optimization on held-out prompts. |
+| 14 | Multimodal search | Retrieve images from text queries using a shared embedding space. |
+| 15 | Archive intelligence engine | Integrate retrieval and inference, then measure search quality and response time. |
+
+## Reading and reproducing the labs
+
+Each published lab will link from the table to its own README with code, data requirements, setup commands, and results. I’ll document the baseline, what changed between runs, and where the evidence falls short.
+
+## Authorship and AI assistance
+
+I set the learning goals and worked with ChatGPT to design the curriculum. ChatGPT drafted this README. Each lab will describe my implementation and experimental work alongside any AI-generated starter code, explanations, or debugging assistance.
