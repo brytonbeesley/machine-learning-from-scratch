@@ -2,20 +2,20 @@
 
 I put this curriculum together because I want to understand machine learning well enough to design, train, and evaluate my own models. In particular, I want to understand the mathematics behind the operations I’ll eventually delegate to a framework like PyTorch.
 
-I began with linear regression, implementing gradient descent in Python using NumPy. Next, I’ll implement backpropagation in NumPy. Later labs will cover computer vision, language modeling, and retrieval. For the final project, I plan to build a search engine for an archive of text and images.
+I began with linear regression, implementing gradient descent in Python using NumPy. I then implemented forward propagation and backpropagation in NumPy for a neural network with one hidden layer. Later labs will cover computer vision, language modeling, and retrieval. For the final project, I plan to build a search engine for an archive of text and images.
 
-**Status:**  1 of 15 labs completed.
+**Status:**  2 of 15 labs completed.
 
 ## How I’ll test my work
 
-In Labs 2 and 3, I’ll give two neural networks identical parameters and the same batch of labeled examples. Before the first update, I’ll compare predictions, loss, and per-parameter gradients from my NumPy implementation with PyTorch’s automatic differentiation. If predictions and loss agree but gradients diverge, I’ll know to investigate the backward pass.
+In Lab 3, I’ll give my NumPy network from Lab 2 and its PyTorch equivalent identical parameters and the same batch of labeled examples. Before the first update, I’ll compare predictions, loss, and per-parameter gradients from my NumPy implementation with PyTorch’s automatic differentiation. If predictions and loss agree but gradients diverge, I’ll know to investigate the backward pass.
 
 ## Curriculum
 
 | Lab | Focus | Planned work |
 | ---: | --- | --- |
 | 01 | [Linear regression](01-smallest-model/README.md) · Complete | Vary the learning rate and compare linear fits on linear and nonlinear data. |
-| 02 | Neural networks | Implement forward propagation and backpropagation in NumPy. |
+| 02 | [Neural networks](02-neural-network/README.md) · Complete | Implement forward propagation and backpropagation in NumPy. |
 | 03 | PyTorch and GPU acceleration | Check manual gradients against PyTorch autograd and benchmark CPU and GPU throughput across batch sizes. |
 | 04 | Computer vision | Train a convolutional classifier and measure the effect of data augmentation on validation accuracy. |
 | 05 | Tokenization | Compare character and byte-pair tokenizers by vocabulary size, sequence length, and exact text reconstruction. |
