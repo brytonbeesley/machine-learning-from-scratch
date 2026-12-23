@@ -2,9 +2,9 @@
 
 I put this curriculum together because I want to understand machine learning well enough to design, train, and evaluate my own models. In particular, I want to understand the mathematics behind the operations I now delegate to a framework like PyTorch.
 
-I began with linear regression, implementing gradient descent in Python using NumPy. I then implemented forward propagation and backpropagation in NumPy for a neural network with one hidden layer. Later labs will cover computer vision, language modeling, and retrieval. For the final project, I plan to build a search engine for an archive of text and images.
+I began with linear regression, implementing gradient descent in Python using NumPy. I then implemented forward propagation and backpropagation in NumPy for a neural network with one hidden layer. In Lab 4, I trained a convolutional neural network on CIFAR-10. After 20 epochs, validation accuracy was 72.98% without data augmentation and 79.24% with random crops and horizontal flips. Later labs will cover language modeling and retrieval. For the final project, I plan to build a search engine for an archive of text and images.
 
-**Status:**  3 of 15 labs completed.
+**Status:**  4 of 15 labs completed.
 
 ## How I tested my work
 
@@ -17,7 +17,7 @@ In Lab 3, I gave my NumPy network from Lab 2 and its PyTorch equivalent identica
 | 01 | [Linear regression](01-smallest-model/README.md) · Complete | Vary the learning rate and compare linear fits on linear and nonlinear data. |
 | 02 | [Neural networks](02-neural-network/README.md) · Complete | Implement forward propagation and backpropagation in NumPy. |
 | 03 | [PyTorch and GPU acceleration](03-pytorch/README.md) · Complete | Check manual gradients against PyTorch autograd and benchmark CPU and GPU throughput across batch sizes. |
-| 04 | Computer vision | Train a convolutional classifier and measure the effect of data augmentation on validation accuracy. |
+| 04 | [Computer vision](04-vision/README.md) · Complete | Train a convolutional classifier and measure the effect of data augmentation on validation accuracy. |
 | 05 | Tokenization | Compare character and byte-pair tokenizers by vocabulary size, sequence length, and exact text reconstruction. |
 | 06 | Embeddings | Train word embeddings and inspect nearest neighbors using cosine similarity. |
 | 07 | Language modeling | Train a next-token predictor and compare samples at different temperatures. |
